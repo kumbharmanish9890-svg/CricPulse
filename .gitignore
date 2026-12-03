@@ -1,0 +1,34 @@
+@"
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Add-Content .gitignore
+@"
+
+# Build output
+target/
+**/target/
+
+# Uploaded user files
+uploads/
+**/uploads/
+"@ | Add-Content .gitignore
+@'
+
+cricpulse-frontend/.env.development
+settings.xml
+'@ | Add-Content .gitignore
+**/.env.development
+cricpulse-frontend/.env.development
